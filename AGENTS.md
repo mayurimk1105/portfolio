@@ -12,3 +12,6 @@ This repository contains the personal portfolio of Mayuri Kulkarni.
 ## Deployment
 - Deployment is automated via GitHub Actions to GitHub Pages.
 - The `base` path in `vite.config.ts` should match the repository name if it's not a custom domain.
+
+## Testing / Verification
+- **Browser Verification:** Always use Chrome DevTools MCP tools (`new_page`, `take_screenshot`, `emulate`, etc.) to visually verify code changes in the browser, ensuring correct rendering and responsiveness across both desktop and mobile views.
